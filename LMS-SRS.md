@@ -4,11 +4,11 @@
 
 ## 1.  Introduction
 
-#### 1.1  What’s LMS
+### 1.1  What’s LMS
 
 LMS is a world-class online-learning management web application that makes it really easy for creators to build own online school.
 
-#### 1.2  Scope of LMS
+### 1.2  Scope of LMS
 
 LMS cannot produce any content about courses and it just helps instructors build own online course system.
 
@@ -23,19 +23,19 @@ Students should be able to sign up LMS by entering their full name, email addres
 ![](img/LMS-Requirement-Student-Signup-01.png)
 
 
-####2.1.2   Login
+#### 2.1.2   Login
 
 Students should be able to sign up LMS by entering an **email address** and **password** to access courses.
 
 ![](img/LMS-Requirement-Student-Login-01.png)
 
 
-####2.1.3   Log out
+#### 2.1.3   Log out
 
 Students should be able to sign up LMS by clicking the **Log Out** button.
 
 
-####2.1.4  Edit Profile
+#### 2.1.4  Edit Profile
 
 (1) Students should be able to edit full name by re-entering full name.
 
@@ -48,7 +48,7 @@ Students should be able to sign up LMS by clicking the **Log Out** button.
 ![](img/LMS-Requirement-Student-EditProfile-01.png)
 
 
-####2.1.5  Reset Password
+#### 2.1.5  Reset Password
 
 (1)  If students forget own password, they should be able to send a request to reset their password by clicking **Forgot Password?** link, entering own email address into the **Email Address** field and then clicking **Send Me Instructions** button.
 
@@ -63,7 +63,7 @@ Students should be able to sign up LMS by clicking the **Log Out** button.
 ![](img/LMS-Requirement-Student-ResetPasswrod-03.png)
 
 
-####2.1.6  Navigate and view course content
+#### 2.1.6  Navigate and view course content
 
 (1) when students have logged in the website, they should be directed to the course view.
 
