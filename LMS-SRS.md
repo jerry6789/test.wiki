@@ -1,6 +1,4 @@
-# <center>LMS</center>
-
-# Software Requirements Specification
+# Software Requirements Specification for LMS
 
 ## 1.  Introduction
 
