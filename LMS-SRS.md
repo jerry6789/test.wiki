@@ -1,12 +1,12 @@
-# Software Requirements Specification for LMS
+# Software Requirements Specification for *LMS*
 
 ## 1.  Introduction
 
-### 1.1  What’s LMS
+### 1.1  What’s *LMS*
 
 LMS is a world-class online-learning management web application that makes it really easy for creators to build own online school.
 
-### 1.2  Scope of LMS
+### 1.2  Scope of *LMS*
 
 LMS cannot produce any content about courses and it just helps instructors build own online course system.
 
