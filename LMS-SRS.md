@@ -1,4 +1,4 @@
-# LMS
+# <center>LMS</center>
 
 # Software Requirements Specification
 
